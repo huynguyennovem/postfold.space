@@ -107,7 +107,7 @@ Folders, posts and notes stay on your devices and in your private iCloud. The de
 
 ### Ads never see your library
 
-Postfold shows ads from Google AdMob. Advertisers never receive your posts, notes or folders, and you choose whether ads can be personalized. Crash reports come only through Apple's built-in tools, and you can turn them off.
+Postfold shows ads from Google AdMob. Advertisers never receive your posts, notes or folders, and you choose whether ads can be personalized. Crash reports come only through Apple's built-in tools, usage statistics never include your library or advertising identifier, and you can turn them off.
 
 [Read the Privacy Policy](https://postfold.space/privacy/)
 
@@ -137,7 +137,7 @@ Postfold re-checks saved posts from time to time. If a post is deleted, made pri
 
 ### Does Postfold collect any data?
 
-Not your content. Your posts, notes and folders stay on your devices and in your private iCloud, and they are never shared with advertisers. Postfold shows ads from Google AdMob, which uses device data such as your IP address, how you interact with ads and, if you allow tracking, your device's advertising identifier. To fix bugs, we receive anonymous crash reports and usage statistics through Apple's built-in tools. You can turn them off in Postfold's Settings and in iOS Settings. The Privacy Policy has the details.
+Not your content. Your posts, notes and folders stay on your devices and in your private iCloud, and they are never shared with advertisers. Postfold shows ads from Google AdMob, which uses device data such as your IP address, how you interact with ads and, if you allow tracking, your device's advertising identifier. To fix bugs and see which features are used, we receive anonymous crash reports through Apple's built-in tools, and usage statistics through Apple and Google Analytics for Firebase, without your advertising identifier. You can turn them off in Postfold's Settings and in iOS Settings. The Privacy Policy has the details.
 
 ### Does it work on iPad?
 

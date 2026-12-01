@@ -38,9 +38,9 @@ From time to time, including in the background, Postfold re-checks a small batch
 
 With iCloud on, your library syncs through the private CloudKit database in your own iCloud account. If two devices save the same post while offline, Postfold merges the duplicates when it next opens.
 
-## 6. Crash reports
+## 6. Crash reports and usage statistics
 
-To find bugs, Postfold relies on tools built into iOS. If you allow it in iOS Settings, Apple shares anonymous crash reports and usage statistics with the developer, and iOS gives the app performance summaries on your device. None of this includes your posts, links, titles or notes, and you can turn it off in Postfold's Settings. The [Privacy Policy](https://postfold.space/privacy/) has the details.
+To find bugs, Postfold relies on tools built into iOS. If you allow it in iOS Settings, Apple shares anonymous crash reports and usage statistics with the developer, and iOS gives the app performance summaries on your device. To see which features are used, the app also counts a few actions, such as saving a post or creating a folder, with Google Analytics for Firebase, without your advertising identifier. None of this includes your posts, links, titles or notes, and you can turn it off in Postfold's Settings. The [Privacy Policy](https://postfold.space/privacy/) has the details.
 
 ## 7. Ads
 
@@ -55,6 +55,6 @@ Postfold shows ads from Google AdMob: a banner under a post's details, ads betwe
 | downloads images or videos | Media is shown by the platform's official embed, from the platform's servers. |
 | opens posts in an in-app browser | Posts open in the platform's app or Safari, where you're already signed in. |
 | shares your library with advertisers | Ads come from Google AdMob, and ad requests never include your posts, links, titles, notes or folders. |
-| includes third-party analytics or crash reporting | Crash and usage reports come only through Apple's built-in tools, without your identity, and you can turn them off. |
+| sends your library to analytics or crash reporting | Crash reports come only through Apple's built-in tools. Usage statistics from Google Analytics for Firebase carry no details and no advertising identifier. You can turn both off. |
 
 Want the technical details? Read about [the technology behind Postfold](https://postfold.space/technology/), or the full [Privacy Policy](https://postfold.space/privacy/).

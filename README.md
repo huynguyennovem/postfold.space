@@ -67,9 +67,12 @@ Each `index.md` mirrors its page: update it together with the HTML, and rebuild 
 
 Content was written from the app code and `docs/architecture.md`. Re-check these pages when the app changes:
 - **Privacy Policy**: §4 network hosts for each platform (oEmbed services and embed scripts), clipboard behavior,
-  background refresh, and §5 crash reports on iPhone and iPad (Apple only: MetricKit on device, Xcode Organizer,
-  App Store Connect; opt-out in the app's Settings). Must match `PrivacyInfo.xcprivacy`, the App Store privacy label
-  and the Settings label of the opt-out.
+  background refresh, and §5 crash reports and usage statistics on iPhone and iPad (crash reports from Apple only:
+  MetricKit on device, Xcode Organizer, App Store Connect; usage statistics also from Google Analytics for Firebase
+  without IDFA; opt-out Collect Diagnostics in the app's Settings). Must match `PrivacyInfo.xcprivacy`,
+  `docs/adr/0011-ios-firebase-analytics.md`, the App Store privacy label and the Settings label of the opt-out.
+  The same facts appear in the home privacy band and FAQ (also in the FAQ JSON-LD), How it works §6, Technology
+  and `llms.txt`.
 - **Privacy Policy §8 (Advertising, all platforms)**: Google AdMob placements, consent form (UMP), the iOS tracking
   prompt (ATT) and the Android advertising ID. Must match `docs/adr/0004-ads-admob.md`, `docs/adr/0006-android-ads.md`,
   the App Store privacy label and the Google Play Data safety form. The same facts appear in the home privacy band

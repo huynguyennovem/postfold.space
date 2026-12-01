@@ -18,7 +18,7 @@ Your library is stored with SwiftData and synced through the private CloudKit da
 
 ### Apple frameworks first
 
-Apple frameworks everywhere except ads, which use the Google Mobile Ads SDK and its consent library. No analytics or crash-reporting libraries from other companies.
+Apple frameworks everywhere except ads, which use the Google Mobile Ads SDK and its consent library, and usage statistics, which use Google Analytics for Firebase without the advertising identifier. No crash-reporting libraries from other companies.
 
 ## Architecture
 
@@ -35,10 +35,11 @@ Apple frameworks everywhere except ads, which use the Google Mobile Ads SDK and 
 
 ## Privacy, verified
 
-- Ads come from the Google Mobile Ads SDK, behind Google's consent form and the iOS tracking prompt. The app's privacy manifest declares tracking for that reason, and ad requests carry nothing from your library.
+- Ads come from the Google Mobile Ads SDK, behind Google's consent form and the iOS tracking prompt. Tracking with the advertising identifier happens only inside Google's SDK, which declares it in its own privacy manifest, and ad requests carry nothing from your library.
 - Crash and performance diagnostics use Apple's MetricKit and Xcode Organizer, with an opt-out in Settings. No third-party service receives them.
+- Usage statistics use Google Analytics for Firebase in its version without the advertising identifier (`FirebaseAnalyticsCore`): a few named events with no parameters, behind the same opt-out. The Share Extension contains no Google code.
 - Clipboard detection asks iOS for a yes/no "is there probably a link?" answer, so no paste prompt appears and nothing is read until you tap Paste.
-- Apart from Google's ad services, the only network hosts the app talks to are the embed and image servers of the platforms your saved posts come from.
+- Apart from Google's ad and analytics services, the only network hosts the app talks to are the embed and image servers of the platforms your saved posts come from.
 
 ## Requirements
 

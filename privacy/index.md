@@ -6,11 +6,11 @@ url: "https://postfold.space/privacy/"
 
 # Privacy Policy
 
-Last updated: November 24, 2026
+Last updated: December 1, 2026
 
 This page explains what Postfold stores, where it is stored, which outside services it talks to, and what crash, usage and advertising information is collected. The iPhone and iPad app and the Android app differ, so each section says which app it describes. Section 8 covers advertising, and section 9 covers what only the Android app does.
 
-**In short:** Postfold has no account and no login. We never see the posts, links, titles, notes or folders you save: they stay on your devices and, on iPhone and iPad, in your private iCloud. To show a post, the app asks the public embed service of the platform it comes from, such as X, Threads, Instagram, Facebook, YouTube, TikTok or Reddit. The app shows ads through Google AdMob, which can use your device's advertising identifier; on iPhone and iPad, only if you allow tracking. Advertisers never receive anything from your library. On iPhone and iPad, there is no third-party analytics: anonymous crash reports and usage statistics reach us through Apple's built-in tools, and you can turn them off. On Android, crash reports and usage statistics go to Google Firebase, and you can turn them off too.
+**In short:** Postfold has no account and no login. We never see the posts, links, titles, notes or folders you save: they stay on your devices and, on iPhone and iPad, in your private iCloud. To show a post, the app asks the public embed service of the platform it comes from, such as X, Threads, Instagram, Facebook, YouTube, TikTok or Reddit. The app shows ads through Google AdMob, which can use your device's advertising identifier; on iPhone and iPad, only if you allow tracking. Advertisers never receive anything from your library. On iPhone and iPad, crash reports reach us through Apple's built-in tools, and usage statistics through Apple and Google Firebase, without the advertising identifier. On Android, crash reports and usage statistics go to Google Firebase. You can turn them off on every platform.
 
 ## 1. Who we are
 
@@ -20,7 +20,7 @@ Postfold is an app for iPhone, iPad and Android developed by Huy Nguyen ("we", "
 
 On every platform, we never receive the content of your library, we do not operate servers for the app, and the app has no user accounts and no sign-in, with any social platform or with us.
 
-**On iPhone and iPad** the app includes one outside service, Google AdMob, which shows ads and collects advertising data, described in section 8. The app has no third-party analytics or crash-reporting SDKs. Apart from advertising, the only information about how the app runs that reaches us is anonymous crash reports, diagnostics and usage statistics provided by Apple, described in section 5.
+**On iPhone and iPad** the app includes two Google services: AdMob, which shows ads and collects advertising data, described in section 8, and Google Analytics for Firebase, which collects usage statistics, described in section 5. The app has no third-party crash-reporting SDK: crash reports and diagnostics come from Apple, also described in section 5.
 
 **On Android** the app includes two Google services, AdMob and Firebase. They collect device identifiers (including the advertising ID), advertising data, crash reports and usage statistics, described in sections 8 and 9.
 
@@ -63,7 +63,7 @@ Like any web request, these connections let the platform see your IP address and
 
 ## 5. Crash reports and usage statistics on iPhone and iPad
 
-To see when Postfold crashes or runs slowly, and how many people use it, the iPhone and iPad app relies on tools built into iOS and provided by Apple. It does not add any third-party service for this.
+To see when Postfold crashes or runs slowly, and how many people use it, the iPhone and iPad app relies on tools built into iOS and provided by Apple, and on Google Analytics for Firebase for usage statistics.
 
 - **Crash reports and diagnostics.** If you turned on *Share With App Developers* in iOS (Settings › Privacy & Security › Analytics & Improvements), Apple sends us crash logs and reports about hangs, performance, energy and disk use for Postfold, through Xcode and App Store Connect.
 - **Usage statistics.** App Store Connect shows us aggregated figures such as installs, sessions, active devices, retention and crash counts, for people who agreed to share analytics with app developers. We see totals, not individuals.
@@ -71,7 +71,15 @@ To see when Postfold crashes or runs slowly, and how many people use it, the iPh
 
 These reports contain technical information only, such as the device model, iOS version, app version and the call stack of the app's own code. They never include the posts, links, titles, notes or folders you save, and Apple does not tell us who you are. Apple handles this data under its [Privacy Policy](https://www.apple.com/legal/privacy/).
 
-**How to turn it off.** Turn off the crash and diagnostics option in Postfold's Settings to stop Postfold from collecting on-device diagnostics. To stop sharing crash and usage data with all app developers, turn off *Share With App Developers* in iOS Settings › Privacy & Security › Analytics & Improvements.
+**Usage statistics (Google Firebase).** The iPhone and iPad app also uses Google Analytics for Firebase, provided by Google.
+
+- **Events** count a few actions, such as saving a post, creating or deleting a folder, importing or exporting a backup, or a saved post becoming unavailable. These events carry no details.
+- **Collected automatically** by Google Analytics: app opens and sessions, app updates, the device model, iOS version, app version and language, your approximate region derived from your IP address, an app-instance identifier created by Firebase and the identifier iOS gives to apps from the same developer (IDFV).
+- **No advertising identifier.** Postfold uses the version of Google Analytics that does not read the advertising identifier (IDFA), even if you allow tracking for ads, and by default tells Google not to use this data for advertising.
+
+These statistics never include the posts, links, author names, titles, notes or folder names you save. Where the law requires consent, the choices you make in Google's consent form (section 8) also apply to Google Analytics. Google processes this data under the [Firebase privacy terms](https://firebase.google.com/support/privacy) and [Google's Privacy Policy](https://policies.google.com/privacy).
+
+**How to turn it off.** Turn off Collect Diagnostics in Postfold's Settings. Postfold then stops sending usage statistics to Google Firebase, stops collecting on-device diagnostics and deletes the ones it kept. To stop sharing crash and usage data with all app developers through Apple, turn off *Share With App Developers* in iOS Settings › Privacy & Security › Analytics & Improvements.
 
 ## 6. Clipboard
 
@@ -130,7 +138,7 @@ On iPhone and iPad:
 - Delete the app to remove its local data. To remove the synced copy, manage Postfold's data in your iCloud storage settings on iPhone, iPad or Mac.
 - Turn off iCloud Sync in Postfold's Settings, or iCloud for Postfold, to keep the library on one device.
 - Turn off Background App Refresh for Postfold in iOS Settings to stop background re-checks.
-- Turn off the crash and diagnostics option in Postfold's Settings, or *Share With App Developers* in iOS, to stop crash and usage reports (see section 5).
+- Turn off Collect Diagnostics in Postfold's Settings to stop usage statistics to Google Firebase and on-device diagnostics, and *Share With App Developers* in iOS to stop Apple's crash and usage reports (see section 5).
 - Turn off tracking for Postfold in iOS Settings › Privacy & Security › Tracking, or change your ad choices under Privacy Options in Postfold's Settings where it is shown (see section 8).
 
 On Android:
@@ -141,7 +149,7 @@ On Android:
 - Change your ad choices under Privacy Options in Postfold's Settings where it is shown, or reset or delete your advertising ID in Android Settings (see section 8).
 - Restrict background use for Postfold in Android Settings to limit background re-checks.
 
-We run no servers and hold no copy of your library. On iPhone and iPad, crash and usage reports reach us without your identity. Advertising data on every platform, and Firebase data on Android, is held by Google and tied to identifiers such as an advertising identifier or an installation identifier, not to your name; we see it as crash reports and aggregate statistics.
+We run no servers and hold no copy of your library. On iPhone and iPad, Apple's crash and usage reports reach us without your identity. Advertising data and Firebase data on every platform are held by Google and tied to identifiers such as an advertising identifier, an app-instance identifier or an installation identifier, not to your name; we see them as crash reports and aggregate statistics.
 
 Postfold does not sell the content of your library or pass it to anyone. Showing personalized ads through Google may count as "selling" or "sharing" personal information under some privacy laws; you can opt out with the controls above. If you have a privacy request or concern, email [huynguyennovem@gmail.com](mailto:huynguyennovem@gmail.com) and we will reply.
 

@@ -1,6 +1,6 @@
 # Postfold
 
-> Postfold is an iPhone, iPad and Android app that saves posts and links from the apps people use into folders they create, with your own titles and notes. It has no login of any kind and shows ads from Google AdMob. On iPhone and iPad it has no third-party analytics and syncs through the user's private iCloud. Requires iOS 18 or later, or Android 8.0 or later.
+> Postfold is an iPhone, iPad and Android app that saves posts and links from the apps people use into folders they create, with your own titles and notes. It has no login of any kind and shows ads from Google AdMob. On iPhone and iPad it syncs through the user's private iCloud. Requires iOS 18 or later, or Android 8.0 or later.
 
 This is the Postfold product site at [postfold.space](https://postfold.space). Markdown versions of each page are linked below for AI assistants and LLMs.
 
@@ -14,7 +14,7 @@ Key facts:
 - Post content comes only from each platform's public oEmbed service; the details screen shows the platform's official embed (on X with "do not track" on); LinkedIn posts and other links are saved without a preview
 - Library stored on device (SwiftData) and synced through the user's private iCloud (CloudKit); the developer runs no server and never receives the user's posts, notes or folders
 - Ads come from Google AdMob (banner on post details, ads between posts in the list, occasional full-screen ad after adding a post), behind Google's consent form and the iOS tracking prompt; ad requests never include the user's posts, notes or folders
-- Crash reports and usage statistics come only through Apple's built-in tools (MetricKit, Xcode Organizer, App Store Connect), without the user's identity, with an opt-out in the app's Settings
+- On iPhone and iPad, crash reports come only through Apple's built-in tools (MetricKit, Xcode Organizer, App Store Connect), without the user's identity; usage statistics come from App Store Connect and Google Analytics for Firebase (a few events with no details, no advertising identifier); one opt-out in the app's Settings turns off Firebase and on-device diagnostics
 - Deleted or private posts are marked Unavailable; the user's link, title, note and folder are kept
 - An Android version keeps the library on the device (Android backup, no sync) and uses Google Firebase for crash reports and usage statistics; see the Privacy Policy
 - Not affiliated with, endorsed by, or sponsored by X Corp., Meta, Google, ByteDance, Reddit or LinkedIn
@@ -26,7 +26,7 @@ Key facts:
 
 - [Home](https://postfold.space/index.md): Overview, features, screenshots and FAQ
 - [How it works](https://postfold.space/how-it-works/index.md): What happens when you save, view and open a post, and where data goes
-- [Technology](https://postfold.space/technology/index.md): SwiftUI, Swift 6, SwiftData, CloudKit; Google Mobile Ads is the only third-party SDK
+- [Technology](https://postfold.space/technology/index.md): SwiftUI, Swift 6, SwiftData, CloudKit; Google Mobile Ads and Google Analytics for Firebase are the only third-party SDKs
 - [Changelog](https://postfold.space/changelog/index.md): What changed in each release, newest first
 
 ## Support
@@ -36,7 +36,7 @@ Key facts:
 
 ## Legal
 
-- [Privacy Policy](https://postfold.space/privacy/index.md): What is stored on device and in iCloud; connections to each platform's embed service; Google AdMob ads, consent and tracking choices; anonymous crash reports via Apple on iPhone and iPad; Google Firebase crash and usage reports on Android
+- [Privacy Policy](https://postfold.space/privacy/index.md): What is stored on device and in iCloud; connections to each platform's embed service; Google AdMob ads, consent and tracking choices; anonymous crash reports via Apple and Google Firebase usage statistics on iPhone and iPad; Google Firebase crash and usage reports on Android
 - [Terms of Use](https://postfold.space/terms/index.md): Terms for using the Postfold app
 
 ## Optional
