@@ -291,6 +291,35 @@ iPhone or iPad with iOS 18 or later. Some interface touches use iOS 26 features 
 
 Every release, newest first. Version numbers match Settings › About in the app.
 
+## Version 1.9
+
+December 3, 2026 · iPhone and iPad
+
+### Pinned posts
+
+- Touch and hold a post and tap **Pin** to keep it at the top of every list it's in. You can also pin from the post screen, or pin several posts at once after tapping **Select**.
+- Pin as many posts as you like. **Unpin** puts a post back in its usual place, and pinning never changes its date modified.
+
+### Post reminders
+
+- Touch and hold a post, tap **Remind Me** and pick **Later Today**, **Tomorrow**, **This Weekend**, **Next Week** or **Custom…** to choose your own date and time.
+- When it's time, Postfold sends a notification. Tap it to open the post. The new **Reminders** list shows every post with a reminder, and a bell marks them in your lists.
+- Each reminder goes off once and clears when you open the post. Reminders are scheduled on your device.
+
+### Richer previews in the list
+
+- Posts saved from the Share sheet keep the title and image the app shares along with the link.
+- For posts and links that arrive without text or an image, Postfold looks up the page's title and preview image once, right after you save, using Apple's link previews. Preview images stay on your device.
+
+## Version 1.8
+
+December 1, 2026 · iPhone and iPad
+
+### Usage statistics
+
+- Postfold now shares basic usage statistics, such as how often posts are saved, through Google Analytics for Firebase. They help decide what to improve next.
+- They never include your posts, links, titles, notes or folders, and never use your advertising identifier. Turn them off anytime in **Settings › Collect Diagnostics**. See the [Privacy Policy](https://postfold.space/privacy/).
+
 ## Version 1.7
 
 November 24, 2026 · iPhone, iPad and Android
