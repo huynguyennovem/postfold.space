@@ -57,4 +57,4 @@ Postfold shows ads from Google AdMob: a banner under a post's details, ads betwe
 | shares your library with advertisers | Ads come from Google AdMob, and ad requests never include your posts, links, titles, notes or folders. |
 | sends your library to analytics or crash reporting | Crash reports come only through Apple's built-in tools. Usage statistics from Google Analytics for Firebase carry no details and no advertising identifier. You can turn both off. |
 
-Want the technical details? Read about [the technology behind Postfold](https://postfold.space/technology/), or the full [Privacy Policy](https://postfold.space/privacy/).
+For every detail about your data, read the full [Privacy Policy](https://postfold.space/privacy/).

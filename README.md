@@ -6,7 +6,6 @@ Published from the GitHub repo `huynguyennovem/postfold.github.io` with GitHub P
 ```
 index.html             home: hero, features, how it works, screenshots, privacy, FAQ, download, sticky download bar
 how-it-works/          where data goes when you save, view and open a post
-technology/            SwiftUI, SwiftData, CloudKit, oEmbed, Google Mobile Ads
 support/               getting started, troubleshooting, contact
 changelog/             release notes, newest first (update with each app release)
 privacy/  terms/       Privacy Policy, Terms of Use
@@ -67,7 +66,7 @@ Release notes describe what users can do, not how the app does it.
 
 ## Keep in sync
 
-The header and footer are repeated in every page. When you change one, change all seven HTML files.
+The header and footer are repeated in every page. When you change one, change all six HTML files.
 After editing `style.css` or `main.js`, bump the `?v=` date on their links in every HTML file (and `404.html`),
 so browsers don't pair a new page with a cached old stylesheet or script.
 Each `index.md` mirrors its page: update it together with the HTML, and rebuild `llms-full.txt`
@@ -79,15 +78,15 @@ Content was written from the app code and `docs/architecture.md`. Re-check these
   MetricKit on device, Xcode Organizer, App Store Connect; usage statistics also from Google Analytics for Firebase
   without IDFA; opt-out Collect Diagnostics in the app's Settings). Must match `PrivacyInfo.xcprivacy`,
   `docs/adr/0011-ios-firebase-analytics.md`, the App Store privacy label and the Settings label of the opt-out.
-  The same facts appear in the home privacy band and FAQ (also in the FAQ JSON-LD), How it works §6, Technology
+  The same facts appear in the home privacy band and FAQ (also in the FAQ JSON-LD), How it works §6
   and `llms.txt`.
 - **Privacy Policy §8 (Advertising, all platforms)**: Google AdMob placements, consent form (UMP), the iOS tracking
   prompt (ATT) and the Android advertising ID. Must match `docs/adr/0004-ads-admob.md`, `docs/adr/0006-android-ads.md`,
   the App Store privacy label and the Google Play Data safety form. The same facts appear in the home privacy band
-  and FAQ (also in the FAQ JSON-LD in `index.html`), How it works §7, Technology and `llms.txt`.
+  and FAQ (also in the FAQ JSON-LD in `index.html`), How it works §7 and `llms.txt`.
 - **Privacy Policy §9 (Android)**: Firebase Crashlytics + Analytics, Android backup. Must match
   `docs/adr/0005-android-firebase.md`, the Data safety form and the Settings label (Collect Diagnostics).
-  The home page, How it works and Technology describe the iPhone and iPad app only.
+  The home page and How it works describe the iPhone and iPad app only.
 - **`app-ads.txt`**: lists the AdMob publisher ID. It must match the publisher ID in the AdMob account
   (`ADMOB_APP_ID` in `ios/Config/Shared.xcconfig`, without the `ca-app-` prefix and the `~app` suffix).
 - **Terms §7 Purchases**: written neutrally because pricing (Phase 5) is not decided.
