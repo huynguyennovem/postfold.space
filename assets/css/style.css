@@ -1066,6 +1066,51 @@ main > :last-child:not(.lightbox) {
 .prose h2 {
   font-size: 1.4rem;
   margin: 40px 0 12px;
+  position: relative;
+}
+
+.heading-link {
+  position: absolute;
+  left: -0.85em;
+  width: 0.85em;
+  color: var(--text-3);
+  font-weight: 500;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.prose .heading-link {
+  text-decoration: none;
+}
+
+.heading-link:hover {
+  color: var(--text);
+}
+
+h2:hover > .heading-link,
+.heading-link:focus-visible,
+.heading-link.copied {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .heading-link {
+    opacity: 0.5;
+  }
+}
+
+.heading-link.copied::after {
+  content: 'Link copied';
+  position: absolute;
+  left: 0;
+  bottom: 100%;
+  margin-bottom: 4px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 0.75rem;
+  white-space: nowrap;
 }
 
 .prose h3 {

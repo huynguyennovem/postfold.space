@@ -14,14 +14,14 @@ December 5, 2026 · iPhone and iPad
 
 ### Pictures for more posts
 
-- Threads and Facebook posts, and X posts without a photo, now show a picture in your lists, taken from the post's official embed: the same view you see when you open the post.
+- Threads and Facebook posts, and X posts without a photo, now show a picture in your lists.
 - X posts with a photo or video show that picture, and posts that share a link show the link's preview image.
 - Links shared from the Facebook and TikTok apps get a title and picture too.
 
 ### Previews for posts you saved earlier
 
 - Posts saved before this update, imported from a backup or synced from another device get their previews automatically, a few at a time each time you open Postfold.
-- Pull down on a post to try again. Preview pictures are made on your device and stay there.
+- Pull down on a post to try again. Preview pictures stay on your device.
 
 ## Version 1.9
 
@@ -41,7 +41,7 @@ December 3, 2026 · iPhone and iPad
 ### Richer previews in the list
 
 - Posts saved from the Share sheet keep the title and image the app shares along with the link.
-- For posts and links that arrive without text or an image, Postfold looks up the page's title and preview image once, right after you save, using Apple's link previews. Preview images stay on your device.
+- Posts and links that arrive without text or an image now get the page's title and preview image. Preview images stay on your device.
 
 ## Version 1.8
 

@@ -57,6 +57,14 @@ Home page only: a bar with both store badges slides in once the hero's badges sc
 while the download section or the footer is visible, or while the cookie banner is open. The × hides it for good
 in that browser (`localStorage` key `postfold-sticky-download-dismissed`).
 
+## Changelog version links
+
+Each version heading in `changelog/index.html` starts with `<a class="heading-link" href="#v1-10">#</a>`, shown on
+hover (faint on touch screens). Clicking it puts the version in the address bar and copies the link. Give every new
+version heading an `id` and its own link.
+
+Release notes describe what users can do, not how the app does it.
+
 ## Keep in sync
 
 The header and footer are repeated in every page. When you change one, change all seven HTML files.

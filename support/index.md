@@ -51,7 +51,7 @@ Posts saved from the Share sheet are added the next time you open Postfold. If i
 
 ### Postfold says "Not a link"
 
-Postfold saves any web link that starts with http:// or https://. Posts from X, Threads, Instagram, Facebook, YouTube, TikTok and Reddit get a preview. LinkedIn posts and other links, such as profiles or articles, are saved as Link Only, without a preview. If you see "Not a link", check that you copied the whole address.
+Postfold saves any web link that starts with http:// or https://. Posts from X, Threads, Instagram, Facebook, YouTube, TikTok and Reddit get a preview. LinkedIn posts and other links, such as profiles or articles, are saved as Link Only, without an embedded post. If you see "Not a link", check that you copied the whole address.
 
 ### A post shows as Unavailable
 

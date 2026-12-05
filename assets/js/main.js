@@ -216,6 +216,20 @@ const CONFIG = {
     });
   };
 
+  // The link also updates the address bar, as any # link does.
+  const setupHeadingLinks = () => {
+    document.querySelectorAll('.heading-link').forEach((link) => {
+      let timer;
+      link.addEventListener('click', () => {
+        navigator.clipboard?.writeText(link.href).then(() => {
+          link.classList.add('copied');
+          clearTimeout(timer);
+          timer = setTimeout(() => link.classList.remove('copied'), 1500);
+        }, () => {});
+      });
+    });
+  };
+
   document.querySelectorAll('[data-year]').forEach((el) => {
     el.textContent = new Date().getFullYear();
   });
@@ -224,5 +238,6 @@ const CONFIG = {
   setupTabs();
   setupLightbox();
   setupStickyDownload();
+  setupHeadingLinks();
   loadGoogleAnalytics();
 })();

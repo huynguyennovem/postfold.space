@@ -6,7 +6,7 @@ url: "https://postfold.space/privacy/"
 
 # Privacy Policy
 
-Last updated: December 1, 2026
+Last updated: December 5, 2026
 
 This page explains what Postfold stores, where it is stored, which outside services it talks to, and what crash, usage and advertising information is collected. The iPhone and iPad app and the Android app differ, so each section says which app it describes. Section 8 covers advertising, and section 9 covers what only the Android app does.
 
@@ -30,6 +30,7 @@ To work, Postfold keeps your library on your device:
 
 - the links of the posts you save, and the author name and handle;
 - a cached copy of each post's text and embed markup, as returned by the platform's embed service, and a thumbnail link when the platform provides one;
+- a small preview picture for the list, kept only on that device: it is not synced through iCloud or included in exports, and it is deleted when you delete the post or it becomes unavailable;
 - your folders, custom titles and notes, and the dates you added or changed them;
 - your app settings (for example the default layout and folder).
 
@@ -39,13 +40,13 @@ To work, Postfold keeps your library on your device:
 
 **Rating prompts.** After you save, import or export, Postfold may ask iOS or Google Play to show the rating prompt. Apple or Google show it and handle your rating; Postfold never learns whether or how you rated.
 
-**Share extension (iPhone and iPad).** When you save from the Share sheet, the link, folder and note are handed to the main app through a shared container on your device. Nothing leaves the device at this step.
+**Share extension (iPhone and iPad).** When you save from the Share sheet, the link, folder and note, and any text or picture the app you share from includes, are handed to the main app through a shared container on your device. Nothing leaves the device at this step.
 
 **Android.** The library stays on your device and does not sync between devices. Section 9 explains Android backup.
 
 ## 4. Connections to social platforms
 
-Postfold never signs in to any social platform, does not use their APIs that need an account or token, and does not scrape their websites. It contacts the platform a post comes from only in these cases:
+Postfold never signs in to any social platform, does not use their APIs that need an account or token, and does not scrape their websites. It contacts the platform a post comes from, or the website a link points to, only in these cases:
 
 - **Saving and re-checking a post.** The app sends the post's link to that platform's public oEmbed service and caches the result. It does this when you save a post and, from time to time, to check that saved posts still exist (including in the background, when the system allows it). The services are:
   - X: `publish.x.com/oembed`, with the "do not track" option turned on;
@@ -55,11 +56,12 @@ Postfold never signs in to any social platform, does not use their APIs that nee
   - TikTok: `tiktok.com/oembed`;
   - Reddit: `reddit.com/oembed`.
 - **Viewing a post.** The post details screen shows the platform's official embedded post. It loads that platform's embed script or player (for example from `platform.twitter.com`, `threads.com`, `instagram.com`, `connect.facebook.net`, `youtube.com`, `tiktok.com` or `embed.reddit.com`), and the post's images, videos and profile pictures come from the platform's servers. On X, "do not track" is turned on. A thumbnail shown in the list also comes from the platform's servers.
+- **Showing previews in the list.** When a saved post has no picture or title yet, Postfold may get them from the post's platform, directly from your device, and keep a small picture on your device. On iPhone and iPad, it may also get the title and picture of LinkedIn posts and other links you save from their websites. This happens after you save a post, from time to time for posts saved earlier, and when you reload a post.
 - **Opening a post.** Tapping Open hands the link to iOS or Android, which opens it in the platform's app or in your browser. Postfold has no in-app browser.
 
-LinkedIn posts and other links are saved as plain links: Postfold does not contact those sites until you open the link yourself.
+LinkedIn posts and other links are saved as plain links, without an embedded post. Apart from the list previews described above on iPhone and iPad, Postfold does not contact those sites until you open the link yourself.
 
-Like any web request, these connections let the platform see your IP address and basic device information. Each platform handles that data under its own privacy policy, not this one: [X](https://x.com/en/privacy), [Meta (Threads, Instagram, Facebook)](https://www.facebook.com/privacy/policy/), [Google (YouTube)](https://policies.google.com/privacy), [TikTok](https://www.tiktok.com/legal/privacy-policy) and [Reddit](https://www.reddit.com/policies/privacy-policy).
+Like any web request, these connections let the platform or website see your IP address and basic device information. Each one handles that data under its own privacy policy, not this one: [X](https://x.com/en/privacy), [Meta (Threads, Instagram, Facebook)](https://www.facebook.com/privacy/policy/), [Google (YouTube)](https://policies.google.com/privacy), [TikTok](https://www.tiktok.com/legal/privacy-policy) and [Reddit](https://www.reddit.com/policies/privacy-policy).
 
 ## 5. Crash reports and usage statistics on iPhone and iPad
 
@@ -87,7 +89,7 @@ When you open the app with "Detect Copied Links" turned on, Postfold asks iOS or
 
 ## 7. Deleted posts
 
-If the platform reports that a post no longer exists or is no longer public, Postfold marks it Unavailable and deletes the cached text and embed. Your link, title, note and folder are kept until you delete them.
+If the platform reports that a post no longer exists or is no longer public, Postfold marks it Unavailable and deletes the cached text, embed and preview picture. Your link, title, note and folder are kept until you delete them.
 
 ## 8. Advertising
 
@@ -107,9 +109,9 @@ Postfold never sends advertisers anything from your library: ad requests carry n
 
 Sections 3, 4, 6, 7 and 8 also describe the Android app. This section covers what is different on Android.
 
-**Storage and backup.** The Android app keeps your library on your device only. There is no sync between devices. If backup is turned on for your Google Account, Android includes Postfold's library and settings in your device backup, so they can be restored when you reinstall the app or move to a new phone. That backup is stored and protected by Google under [Google's Privacy Policy](https://policies.google.com/privacy). We have no access to it.
+**Storage and backup.** The Android app keeps your library on your device only. There is no sync between devices. If backup is turned on for your Google Account, Android includes Postfold's library and settings in your device backup, so they can be restored when you reinstall the app or move to a new phone. Preview pictures are not included. That backup is stored and protected by Google under [Google's Privacy Policy](https://policies.google.com/privacy). We have no access to it.
 
-**Saving from the Share sheet.** The link, folder and note are saved directly into the library on your device.
+**Saving from the Share sheet.** The link, folder and note, and any text or picture the app you share from includes, are saved directly into the library on your device.
 
 **Crash reports and usage statistics (Google Firebase).** The Android app uses Firebase Crashlytics and Google Analytics for Firebase, both provided by Google.
 
