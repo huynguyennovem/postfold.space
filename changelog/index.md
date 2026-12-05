@@ -8,6 +8,21 @@ url: "https://postfold.space/changelog/"
 
 Every release, newest first. Version numbers match Settings › About in the app.
 
+## Version 1.10
+
+December 5, 2026 · iPhone and iPad
+
+### Pictures for more posts
+
+- Threads and Facebook posts, and X posts without a photo, now show a picture in your lists, taken from the post's official embed: the same view you see when you open the post.
+- X posts with a photo or video show that picture, and posts that share a link show the link's preview image.
+- Links shared from the Facebook and TikTok apps get a title and picture too.
+
+### Previews for posts you saved earlier
+
+- Posts saved before this update, imported from a backup or synced from another device get their previews automatically, a few at a time each time you open Postfold.
+- Pull down on a post to try again. Preview pictures are made on your device and stay there.
+
 ## Version 1.9
 
 December 3, 2026 · iPhone and iPad
