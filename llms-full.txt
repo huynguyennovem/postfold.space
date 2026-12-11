@@ -247,6 +247,42 @@ For every detail about your data, read the full [Privacy Policy](https://postfol
 
 Every release, newest first. Version numbers match Settings › About in the app.
 
+## Version 1.11
+
+December 11, 2026 · iPhone and iPad
+
+### Tags, subfolders and Smart Folders
+
+- Add tags to a post from the post screen or the share sheet, or to several posts at once after tapping **Select**. Tags show as #name, and the sidebar lists them under **Tags**, where you can rename, merge or delete them.
+- Put folders inside other folders: touch and hold a folder and tap **New Subfolder**. Tap a folder to see its own posts, and tap the arrow next to it to show or hide its subfolders.
+- Save a search or filter as a Smart Folder with **Save as Smart Folder…** in the sort menu. It keeps itself up to date as posts match, and the post screen shows which Smart Folders a post is in.
+
+### Save faster
+
+- Turn on **Quick Save** in Settings › Save Faster to save from the share sheet right away, into the folder you used last. Tap **Edit** if you want to change it.
+- When you save, Postfold suggests folders based on where you put posts from the same author or site.
+- The **Save Copied Link** control opens Postfold with the link you copied, ready to save. Add it to Control Center, the Lock Screen or the Action button.
+
+### Find posts faster
+
+- Your saved posts show up in Spotlight. Tap a result to open the post.
+- As you type a search, pick a platform, folder, author or tag to narrow the results. Inside a folder, choose **This Folder** or **All Posts**. Recent searches stay on your device.
+- Search also finds words that appear in preview pictures.
+
+### Use Postfold from anywhere
+
+- Home Screen widgets: **Recent Saves**, **To Revisit** and **Folder**.
+- Shortcuts and Siri: **Save Link**, **Open Folder**, **Search Posts** and **Get Posts**.
+- Touch and hold the Postfold icon for **Save Copied Link**, **Add Post** and **To Revisit**.
+- The post screen suggests folders for unsorted posts. On devices with Apple Intelligence, tap **Suggest with Apple Intelligence** for a short title as well.
+
+### Also new
+
+- Importing browser bookmarks or a CSV file keeps their folders.
+- Tapping **Copy Link** shows "Link Copied".
+- Title and note edits save reliably, and each field has a clear button while you edit it.
+- Preview pictures are no longer included in your iPhone or iPad backup.
+
 ## Version 1.10
 
 December 5, 2026 · iPhone and iPad
