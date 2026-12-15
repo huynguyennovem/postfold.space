@@ -1,6 +1,6 @@
 ---
-title: "Postfold: Organize your posts neatly"
-description: "Postfold saves posts and links from the apps you use into your own folders with titles, notes, sorting and search. No login, no account. For iPhone, iPad and Android, with private iCloud sync on iPhone and iPad."
+title: "Postfold: Organize Saved Posts and Links in Folders"
+description: "Postfold saves posts and links from your apps into your own folders with titles, notes and search. No login, no account. For iPhone, iPad and Android."
 url: "https://postfold.space/"
 ---
 
