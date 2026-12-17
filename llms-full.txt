@@ -1,6 +1,6 @@
 # Postfold
 
-> Postfold is an iPhone, iPad and Android app that saves posts and links from the apps people use into folders they create, with their own titles and notes. It has no login of any kind and shows ads from Google AdMob. On iPhone and iPad it syncs through the user's private iCloud. Requires iOS 18 or later, or Android 8.0 or later.
+> Postfold is an iPhone, iPad and Android app that saves posts and links from the apps people use into folders they create, with their own titles and notes. It has no login of any kind. It is free with ads from Google AdMob; Postfold Pro, an optional one-time purchase, removes the ads and unlocks advanced features. On iPhone and iPad it syncs through the user's private iCloud. Requires iOS 18 or later, or Android 8.0 or later.
 
 This is the Postfold product site at [postfold.space](https://postfold.space). Markdown versions of each page are linked below for AI assistants and LLMs.
 
@@ -15,6 +15,7 @@ Key facts:
 - The list shows a picture and title for most posts and links; preview pictures stay on the device
 - Library stored on the device and synced through the user's private iCloud; the developer runs no server and never receives the user's posts, notes or folders
 - Ads come from Google AdMob (banner on post details, ads between posts in the list, occasional full-screen ad after adding a post), behind Google's consent form and the iOS tracking prompt; ad requests never include the user's posts, notes or folders
+- Postfold Pro (one-time purchase, no subscription, bought in Settings › Postfold Pro) removes every ad, so the app no longer shows the consent form or tracking prompt, and unlocks Smart Folders, subfolders, reminders, Home Screen widgets and on-device suggestions; saving stays free and unlimited; Restore Purchases brings Pro back on a new device; users who saved posts before version 1.12 keep every feature at no cost
 - On iPhone and iPad, crash reports come only through Apple's built-in tools, without the user's identity; usage statistics come through Apple and Google Analytics for Firebase (a few events with no details, no advertising identifier); one opt-out in the app's Settings turns off Firebase and on-device diagnostics
 - Deleted or private posts are marked Unavailable; the user's link, title, note and folder are kept
 - An Android version keeps the library on the device (Android backup, no sync) and uses Google Firebase for crash reports and usage statistics; see the Privacy Policy
@@ -166,7 +167,7 @@ Yes. Postfold runs on iPhone and iPad with iOS 18 or later. On iPad you see fold
 
 ### How much does Postfold cost?
 
-Any price or in-app purchase is shown on the App Store listing before you download or buy.
+Postfold is free, with no limit on how much you save. Postfold Pro is an optional one-time purchase that removes the ads and unlocks Smart Folders, subfolders, reminders, Home Screen widgets and on-device suggestions. The price is shown in the app and on the App Store before you buy, and Restore Purchases brings Pro back on a new device. If you saved posts before Pro arrived, you keep every feature at no cost.
 
 ### Is Postfold affiliated with any social network?
 
@@ -246,6 +247,27 @@ For every detail about your data, read the full [Privacy Policy](https://postfol
 # What's new in Postfold
 
 Every release, newest first. Version numbers match Settings › About in the app.
+
+## Version 1.12
+
+December 17, 2026 · iPhone and iPad
+
+### Postfold Pro
+
+- Postfold stays free, with no limit on how much you save. **Postfold Pro** is a one-time purchase that removes the ads and unlocks the advanced features:
+  - **Smart Folders**: save a search or filter as a folder that fills itself.
+  - **Subfolders**: put folders inside other folders.
+  - **Reminders**: revisit reminders, and **Remind Me** on any post.
+  - **Home Screen widgets**: Recent Saves, To Revisit or a folder of your choice.
+  - **On-device suggestions**: search for words in preview pictures, and get titles, folders and tags from Apple Intelligence.
+- Open **Settings › Postfold Pro** to buy. The price is shown in your local currency before you buy. Locked features show a **PRO** badge and open the same screen.
+- With Pro there are no banners, no ads between posts and no full-screen ads, and Postfold no longer asks about ad consent or tracking.
+- **Restore Purchases**, in Settings › Postfold Pro, brings Pro back on a new iPhone or iPad signed in with the same Apple Account.
+
+### Thank you for saving with Postfold
+
+- If you saved posts before this update, you keep every feature at no cost. Settings shows **Early Supporter**, and Pro only removes the ads.
+- Nothing you set up goes away: Smart Folders, subfolders and reminders you already have keep working without Pro. Only creating new ones asks for Pro.
 
 ## Version 1.11
 
@@ -688,7 +710,7 @@ Huy Nguyen Email: [support@postfold.space](mailto:support@postfold.space)
 
 # Terms of Use
 
-Last updated: November 7, 2026
+Last updated: December 17, 2026
 
 These terms apply to the Postfold app and this website. Please read them before using Postfold.
 
@@ -718,7 +740,7 @@ Use Postfold only for lawful, personal purposes. Do not use it to break the term
 
 ## 7. Purchases
 
-If Postfold offers a paid version, in-app purchases or subscriptions, they are sold and billed by Apple through the App Store. Prices are shown before you buy. Subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period, in your Apple Account settings. Refunds are handled by Apple under its policies.
+Postfold is free to download and use. Postfold Pro is an optional one-time in-app purchase that removes ads and unlocks advanced features; there are no subscriptions. It is sold and billed by the store you bought it from, Apple's App Store or Google Play, and the price is shown before you buy. A purchase belongs to the account you bought it with on that store: use Restore Purchases in the app's Settings to bring Pro back on another device signed in with the same account. It does not transfer between the App Store and Google Play. Refunds are handled by Apple or Google under their policies. If a purchase is refunded or revoked, Pro features are locked again, and nothing you saved is deleted.
 
 ## 8. Intellectual property
 

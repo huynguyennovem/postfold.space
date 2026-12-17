@@ -145,7 +145,7 @@ Yes. Postfold runs on iPhone and iPad with iOS 18 or later. On iPad you see fold
 
 ### How much does Postfold cost?
 
-Any price or in-app purchase is shown on the App Store listing before you download or buy.
+Postfold is free, with no limit on how much you save. Postfold Pro is an optional one-time purchase that removes the ads and unlocks Smart Folders, subfolders, reminders, Home Screen widgets and on-device suggestions. The price is shown in the app and on the App Store before you buy, and Restore Purchases brings Pro back on a new device. If you saved posts before Pro arrived, you keep every feature at no cost.
 
 ### Is Postfold affiliated with any social network?
 

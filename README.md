@@ -89,7 +89,7 @@ Content was written from the app code and `docs/architecture.md`. Re-check these
   The home page and How it works describe the iPhone and iPad app only.
 - **`app-ads.txt`**: lists the AdMob publisher ID. It must match the publisher ID in the AdMob account
   (`ADMOB_APP_ID` in `ios/Config/Shared.xcconfig`, without the `ca-app-` prefix and the `~app` suffix).
-- **Terms §7 Purchases**: written neutrally because pricing (Phase 5) is not decided.
+- **Terms §7 Purchases**: Postfold Pro, a one-time in-app purchase on the App Store and Google Play (no subscriptions), Restore Purchases, refunds. Must match `docs/adr/0017-pro-one-time-purchase.md` and `docs/specs/pro.md`. The FAQ "How much does Postfold cost?" (also in the FAQ JSON-LD) and `llms.txt` say the same.
 - **Features / FAQ**: layouts (Preview, Compact, Grid), sort fields, filters, iCloud sync being free.
 - **Screenshots** come from `design/store/app-store/` (HTML re-creations of the UI). Replace them with
   real simulator captures once available: re-export to WebP at 600 px wide (iPhone) / 1400 px (iPad).

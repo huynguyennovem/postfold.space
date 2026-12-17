@@ -8,6 +8,27 @@ url: "https://postfold.space/changelog/"
 
 Every release, newest first. Version numbers match Settings › About in the app.
 
+## Version 1.12
+
+December 17, 2026 · iPhone and iPad
+
+### Postfold Pro
+
+- Postfold stays free, with no limit on how much you save. **Postfold Pro** is a one-time purchase that removes the ads and unlocks the advanced features:
+  - **Smart Folders**: save a search or filter as a folder that fills itself.
+  - **Subfolders**: put folders inside other folders.
+  - **Reminders**: revisit reminders, and **Remind Me** on any post.
+  - **Home Screen widgets**: Recent Saves, To Revisit or a folder of your choice.
+  - **On-device suggestions**: search for words in preview pictures, and get titles, folders and tags from Apple Intelligence.
+- Open **Settings › Postfold Pro** to buy. The price is shown in your local currency before you buy. Locked features show a **PRO** badge and open the same screen.
+- With Pro there are no banners, no ads between posts and no full-screen ads, and Postfold no longer asks about ad consent or tracking.
+- **Restore Purchases**, in Settings › Postfold Pro, brings Pro back on a new iPhone or iPad signed in with the same Apple Account.
+
+### Thank you for saving with Postfold
+
+- If you saved posts before this update, you keep every feature at no cost. Settings shows **Early Supporter**, and Pro only removes the ads.
+- Nothing you set up goes away: Smart Folders, subfolders and reminders you already have keep working without Pro. Only creating new ones asks for Pro.
+
 ## Version 1.11
 
 December 11, 2026 · iPhone and iPad

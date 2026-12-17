@@ -1,6 +1,6 @@
 # Postfold
 
-> Postfold is an iPhone, iPad and Android app that saves posts and links from the apps people use into folders they create, with their own titles and notes. It has no login of any kind and shows ads from Google AdMob. On iPhone and iPad it syncs through the user's private iCloud. Requires iOS 18 or later, or Android 8.0 or later.
+> Postfold is an iPhone, iPad and Android app that saves posts and links from the apps people use into folders they create, with their own titles and notes. It has no login of any kind. It is free with ads from Google AdMob; Postfold Pro, an optional one-time purchase, removes the ads and unlocks advanced features. On iPhone and iPad it syncs through the user's private iCloud. Requires iOS 18 or later, or Android 8.0 or later.
 
 This is the Postfold product site at [postfold.space](https://postfold.space). Markdown versions of each page are linked below for AI assistants and LLMs.
 
@@ -15,6 +15,7 @@ Key facts:
 - The list shows a picture and title for most posts and links; preview pictures stay on the device
 - Library stored on the device and synced through the user's private iCloud; the developer runs no server and never receives the user's posts, notes or folders
 - Ads come from Google AdMob (banner on post details, ads between posts in the list, occasional full-screen ad after adding a post), behind Google's consent form and the iOS tracking prompt; ad requests never include the user's posts, notes or folders
+- Postfold Pro (one-time purchase, no subscription, bought in Settings › Postfold Pro) removes every ad, so the app no longer shows the consent form or tracking prompt, and unlocks Smart Folders, subfolders, reminders, Home Screen widgets and on-device suggestions; saving stays free and unlimited; Restore Purchases brings Pro back on a new device; users who saved posts before version 1.12 keep every feature at no cost
 - On iPhone and iPad, crash reports come only through Apple's built-in tools, without the user's identity; usage statistics come through Apple and Google Analytics for Firebase (a few events with no details, no advertising identifier); one opt-out in the app's Settings turns off Firebase and on-device diagnostics
 - Deleted or private posts are marked Unavailable; the user's link, title, note and folder are kept
 - An Android version keeps the library on the device (Android backup, no sync) and uses Google Firebase for crash reports and usage statistics; see the Privacy Policy

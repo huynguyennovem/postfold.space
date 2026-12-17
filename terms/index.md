@@ -6,7 +6,7 @@ url: "https://postfold.space/terms/"
 
 # Terms of Use
 
-Last updated: November 7, 2026
+Last updated: December 17, 2026
 
 These terms apply to the Postfold app and this website. Please read them before using Postfold.
 
@@ -36,7 +36,7 @@ Use Postfold only for lawful, personal purposes. Do not use it to break the term
 
 ## 7. Purchases
 
-If Postfold offers a paid version, in-app purchases or subscriptions, they are sold and billed by Apple through the App Store. Prices are shown before you buy. Subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period, in your Apple Account settings. Refunds are handled by Apple under its policies.
+Postfold is free to download and use. Postfold Pro is an optional one-time in-app purchase that removes ads and unlocks advanced features; there are no subscriptions. It is sold and billed by the store you bought it from, Apple's App Store or Google Play, and the price is shown before you buy. A purchase belongs to the account you bought it with on that store: use Restore Purchases in the app's Settings to bring Pro back on another device signed in with the same account. It does not transfer between the App Store and Google Play. Refunds are handled by Apple or Google under their policies. If a purchase is refunded or revoked, Pro features are locked again, and nothing you saved is deleted.
 
 ## 8. Intellectual property
 
