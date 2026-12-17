@@ -14,7 +14,7 @@ This page explains what Postfold stores, where it is stored, which outside servi
 
 ## 1. Who we are
 
-Postfold is an app for iPhone, iPad and Android developed by Huy Nguyen ("we", "us"). If you have any question about this policy, email [huynguyennovem@gmail.com](mailto:huynguyennovem@gmail.com).
+Postfold is an app for iPhone, iPad and Android developed by Huy Nguyen ("we", "us"). If you have any question about this policy, email [support@postfold.space](mailto:support@postfold.space).
 
 ## 2. Information we collect
 
@@ -153,7 +153,7 @@ On Android:
 
 We run no servers and hold no copy of your library. On iPhone and iPad, Apple's crash and usage reports reach us without your identity. Advertising data and Firebase data on every platform are held by Google and tied to identifiers such as an advertising identifier, an app-instance identifier or an installation identifier, not to your name; we see them as crash reports and aggregate statistics.
 
-Postfold does not sell the content of your library or pass it to anyone. Showing personalized ads through Google may count as "selling" or "sharing" personal information under some privacy laws; you can opt out with the controls above. If you have a privacy request or concern, email [huynguyennovem@gmail.com](mailto:huynguyennovem@gmail.com) and we will reply.
+Postfold does not sell the content of your library or pass it to anyone. Showing personalized ads through Google may count as "selling" or "sharing" personal information under some privacy laws; you can opt out with the controls above. If you have a privacy request or concern, email [support@postfold.space](mailto:support@postfold.space) and we will reply.
 
 ## 12. Children
 
@@ -169,4 +169,4 @@ If the app's data practices change, for example if a new feature needs a new ser
 
 ## 15. Contact
 
-Huy Nguyen Email: [huynguyennovem@gmail.com](mailto:huynguyennovem@gmail.com)
+Huy Nguyen Email: [support@postfold.space](mailto:support@postfold.space)

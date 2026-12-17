@@ -32,7 +32,7 @@ Key facts:
 ## Support
 
 - [Support](https://postfold.space/support/index.md): Getting started, troubleshooting and contact
-- [Email](mailto:huynguyennovem@gmail.com): Support and privacy questions
+- [Email](mailto:support@postfold.space): Support and privacy questions
 
 ## Legal
 

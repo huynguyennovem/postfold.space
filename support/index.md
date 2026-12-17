@@ -10,15 +10,15 @@ Answers to common questions, plus a direct line to the developer.
 
 ### Contact support
 
-Questions, feedback or feature ideas. Write to huynguyennovem@gmail.com.
+Questions, feedback or feature ideas. Write to support@postfold.space.
 
-[Email us](mailto:huynguyennovem@gmail.com?subject=Postfold%20support)
+[Email us](mailto:support@postfold.space?subject=Postfold%20support)
 
 ### Report a bug
 
 Tell us what happened and the steps to reproduce it. Include your device, iOS version and the app version from Settings › About.
 
-[Send a bug report](mailto:huynguyennovem@gmail.com?subject=Postfold%20bug%20report&body=Device%3A%20%0AiOS%20version%3A%20%0APostfold%20version%3A%20%0A%0AWhat%20happened%3A%20%0A%0ASteps%20to%20reproduce%3A%20)
+[Send a bug report](mailto:support@postfold.space?subject=Postfold%20bug%20report&body=Device%3A%20%0AiOS%20version%3A%20%0APostfold%20version%3A%20%0A%0AWhat%20happened%3A%20%0A%0ASteps%20to%20reproduce%3A%20)
 
 ### Privacy questions
 
@@ -67,6 +67,6 @@ The embedded post loads from the platform's servers, so it needs an internet con
 
 ## Still stuck?
 
-Email [huynguyennovem@gmail.com](mailto:huynguyennovem@gmail.com). We usually reply within a few days. Postfold is made by one independent developer, so thank you for your patience.
+Email [support@postfold.space](mailto:support@postfold.space). We usually reply within a few days. Postfold is made by one independent developer, so thank you for your patience.
 
 Looking for general questions? See the [FAQ on the home page](https://postfold.space/#faq).

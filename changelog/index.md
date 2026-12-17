@@ -197,6 +197,6 @@ The first release of Postfold.
 
 ---
 
-Found a bug or have an idea? [Email the developer](mailto:huynguyennovem@gmail.com?subject=Postfold%20feedback) or visit [Support](https://postfold.space/support/).
+Found a bug or have an idea? [Email the developer](mailto:support@postfold.space?subject=Postfold%20feedback) or visit [Support](https://postfold.space/support/).
 
 Postfold is not affiliated with, endorsed by, or sponsored by X Corp., Meta, Google, ByteDance, Reddit or LinkedIn.

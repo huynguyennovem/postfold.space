@@ -56,4 +56,4 @@ We may update these terms. The date at the top shows the latest version, and con
 
 ## 12. Contact
 
-Questions about these terms: [huynguyennovem@gmail.com](mailto:huynguyennovem@gmail.com)
+Questions about these terms: [support@postfold.space](mailto:support@postfold.space)

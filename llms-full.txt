@@ -436,7 +436,7 @@ The first release of Postfold.
 
 ---
 
-Found a bug or have an idea? [Email the developer](mailto:huynguyennovem@gmail.com?subject=Postfold%20feedback) or visit [Support](https://postfold.space/support/).
+Found a bug or have an idea? [Email the developer](mailto:support@postfold.space?subject=Postfold%20feedback) or visit [Support](https://postfold.space/support/).
 
 Postfold is not affiliated with, endorsed by, or sponsored by X Corp., Meta, Google, ByteDance, Reddit or LinkedIn.
 
@@ -450,15 +450,15 @@ Answers to common questions, plus a direct line to the developer.
 
 ### Contact support
 
-Questions, feedback or feature ideas. Write to huynguyennovem@gmail.com.
+Questions, feedback or feature ideas. Write to support@postfold.space.
 
-[Email us](mailto:huynguyennovem@gmail.com?subject=Postfold%20support)
+[Email us](mailto:support@postfold.space?subject=Postfold%20support)
 
 ### Report a bug
 
 Tell us what happened and the steps to reproduce it. Include your device, iOS version and the app version from Settings › About.
 
-[Send a bug report](mailto:huynguyennovem@gmail.com?subject=Postfold%20bug%20report&body=Device%3A%20%0AiOS%20version%3A%20%0APostfold%20version%3A%20%0A%0AWhat%20happened%3A%20%0A%0ASteps%20to%20reproduce%3A%20)
+[Send a bug report](mailto:support@postfold.space?subject=Postfold%20bug%20report&body=Device%3A%20%0AiOS%20version%3A%20%0APostfold%20version%3A%20%0A%0AWhat%20happened%3A%20%0A%0ASteps%20to%20reproduce%3A%20)
 
 ### Privacy questions
 
@@ -507,7 +507,7 @@ The embedded post loads from the platform's servers, so it needs an internet con
 
 ## Still stuck?
 
-Email [huynguyennovem@gmail.com](mailto:huynguyennovem@gmail.com). We usually reply within a few days. Postfold is made by one independent developer, so thank you for your patience.
+Email [support@postfold.space](mailto:support@postfold.space). We usually reply within a few days. Postfold is made by one independent developer, so thank you for your patience.
 
 Looking for general questions? See the [FAQ on the home page](https://postfold.space/#faq).
 
@@ -525,7 +525,7 @@ This page explains what Postfold stores, where it is stored, which outside servi
 
 ## 1. Who we are
 
-Postfold is an app for iPhone, iPad and Android developed by Huy Nguyen ("we", "us"). If you have any question about this policy, email [huynguyennovem@gmail.com](mailto:huynguyennovem@gmail.com).
+Postfold is an app for iPhone, iPad and Android developed by Huy Nguyen ("we", "us"). If you have any question about this policy, email [support@postfold.space](mailto:support@postfold.space).
 
 ## 2. Information we collect
 
@@ -664,7 +664,7 @@ On Android:
 
 We run no servers and hold no copy of your library. On iPhone and iPad, Apple's crash and usage reports reach us without your identity. Advertising data and Firebase data on every platform are held by Google and tied to identifiers such as an advertising identifier, an app-instance identifier or an installation identifier, not to your name; we see them as crash reports and aggregate statistics.
 
-Postfold does not sell the content of your library or pass it to anyone. Showing personalized ads through Google may count as "selling" or "sharing" personal information under some privacy laws; you can opt out with the controls above. If you have a privacy request or concern, email [huynguyennovem@gmail.com](mailto:huynguyennovem@gmail.com) and we will reply.
+Postfold does not sell the content of your library or pass it to anyone. Showing personalized ads through Google may count as "selling" or "sharing" personal information under some privacy laws; you can opt out with the controls above. If you have a privacy request or concern, email [support@postfold.space](mailto:support@postfold.space) and we will reply.
 
 ## 12. Children
 
@@ -680,7 +680,7 @@ If the app's data practices change, for example if a new feature needs a new ser
 
 ## 15. Contact
 
-Huy Nguyen Email: [huynguyennovem@gmail.com](mailto:huynguyennovem@gmail.com)
+Huy Nguyen Email: [support@postfold.space](mailto:support@postfold.space)
 
 ---
 
@@ -738,4 +738,4 @@ We may update these terms. The date at the top shows the latest version, and con
 
 ## 12. Contact
 
-Questions about these terms: [huynguyennovem@gmail.com](mailto:huynguyennovem@gmail.com)
+Questions about these terms: [support@postfold.space](mailto:support@postfold.space)
